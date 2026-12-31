@@ -5,13 +5,13 @@
   {
    "id": "com.imoosh61.xdownload",
    "name": "X Download",
-   "version": "1.5",
+   "version": "1.6",
    "author": "جود لمحمد",
-   "description": "زر تنزيل أعلى يسار فيديوهات X مع شريط تقدم (نسخة أمان 1.5): حفظ في الصور أو الملفات أو مشاركة.",
+   "description": "زر تنزيل أعلى يسار فيديوهات X مع شريط تقدم (1.6 بمسارات X 12.53 المؤكدة من ملف محمد المعدّل): حفظ في الصور أو الملفات أو مشاركة.",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
-   "file": "packages/com.imoosh61.xdownload-1.5.json",
-   "sha256": "27ae705d399de31564c70690c4a4a3e2c86730c64ad6f9a7464f47741fe54422"
+   "file": "packages/com.imoosh61.xdownload-1.6.json",
+   "sha256": "cbed22e01fb9de1dd62b4fab9e15edac12b207557ed4400434c1d8fcfda40714"
   }
  ]
 }
