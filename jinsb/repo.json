@@ -1,17 +1,17 @@
 {
  "name": "imoosh61",
- "description": "مصدر jinsb خاص بمحمد: تنزيل فيديوهات X.",
+ "description": "مصدر jinsb من imoosh61: تنزيل فيديوهات X.",
  "packages": [
   {
    "id": "com.imoosh61.xdownload",
    "name": "X Download",
    "version": "1.9",
-   "author": "جود لمحمد",
+   "author": "imoosh61",
    "description": "زر سهم دائري شفاف عائم على نافذة X مع شريط تقدم (1.9): أصغر قليلًا وثابت الظهور أثناء تشغيل الفيديو، وينزّل الفيديو المفتوح/الظاهر حاليًا: حفظ في الصور أو الملفات أو مشاركة.",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
    "file": "packages/com.imoosh61.xdownload-1.9.json",
-   "sha256": "96fb6f8d258b52f23f1b16df3b56aafa35d1d43b7149bea7dc77845a61933028"
+   "sha256": "2124dd6b919c31556b0730adf532e9f9e8c55030d0b70723f58a14bb93854479"
   }
  ]
 }
