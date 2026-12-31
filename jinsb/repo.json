@@ -1,0 +1,17 @@
+{
+ "name": "تويكات محمد",
+ "description": "مصدر jinsb خاص بمحمد: تنزيل فيديوهات X.",
+ "packages": [
+  {
+   "id": "com.imoosh61.xdownload",
+   "name": "X Download",
+   "version": "1.1",
+   "author": "جود لمحمد",
+   "description": "زر تنزيل أعلى يسار فيديوهات X مع شريط تقدم: حفظ في الصور أو الملفات أو مشاركة.",
+   "section": "Apps",
+   "app": "com.atebits.Tweetie2",
+   "file": "packages/com.imoosh61.xdownload-1.1.json",
+   "sha256": "7dd4fdcac36ac84038dbaee7a963b63bf0b7ca7e90dc1e29a674c19f9712efab"
+  }
+ ]
+}
