@@ -5,13 +5,13 @@
   {
    "id": "com.imoosh61.xdownload",
    "name": "X Download",
-   "version": "1.8",
+   "version": "1.9",
    "author": "جود لمحمد",
-   "description": "زر سهم دائري شفاف عائم على نافذة X مع شريط تقدم (1.8): ينزّل الفيديو المفتوح/الظاهر حاليًا: حفظ في الصور أو الملفات أو مشاركة.",
+   "description": "زر سهم دائري شفاف عائم على نافذة X مع شريط تقدم (1.9): أصغر قليلًا وثابت الظهور أثناء تشغيل الفيديو، وينزّل الفيديو المفتوح/الظاهر حاليًا: حفظ في الصور أو الملفات أو مشاركة.",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
-   "file": "packages/com.imoosh61.xdownload-1.8.json",
-   "sha256": "b42772be72ad9e421d5cf4d9bea5c11814b7e1a53baf4c94170299b378f4bb21"
+   "file": "packages/com.imoosh61.xdownload-1.9.json",
+   "sha256": "96fb6f8d258b52f23f1b16df3b56aafa35d1d43b7149bea7dc77845a61933028"
   }
  ]
 }
