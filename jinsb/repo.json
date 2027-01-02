@@ -26,12 +26,12 @@
   {
    "id": "com.imoosh61.paddock",
    "name": "PadDock",
-   "version": "1.0",
+   "version": "1.1",
    "author": "imoosh61",
    "description": "دوك سفلي بأسلوب الآيباد للواجهة العربية: يسار مكتبة التطبيقات وآخر تطبيقين مفتوحين، فاصل، ويمين أربعة تطبيقات أساسية من دوكك بشاراتها. أيقونة 51 نقطة بتباعد مريح 62 ودوك بعرض الشاشة تقريبًا حتى لا تصغر الأيقونات. عطّل دوك الآيباد في Cyanide وأي تعديل دوك آخر قبل تفعيله.",
    "section": "Dock",
-   "file": "packages/com.imoosh61.paddock-1.0.json",
-   "sha256": "3310f0330c80822fa8ceaac3a780d2857bc61b8e069054b6cf7ffff4f74570cc"
+   "file": "packages/com.imoosh61.paddock-1.1.json",
+   "sha256": "178415efc965dd4bbf247201f823d1ac9aa6e082afd9ab1ae2b6337b80d25db6"
   }
  ]
 }
