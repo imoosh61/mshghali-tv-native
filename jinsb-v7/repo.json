@@ -5,13 +5,13 @@
   {
    "id": "com.imoosh61.xsave",
    "name": "XSave",
-   "version": "0.4",
+   "version": "0.5",
    "author": "imoosh61",
-   "description": "تنزيل الفيديو المشغّل في X الأصلي والمعدّل (BHTwitter) مع شريط تقدم ومشاركة أو حفظ.",
+   "description": "تنزيل الفيديو المشغّل في X الأصلي والمعدّل (BHTwitter) بأعلى جودة مع شريط تقدم ومشاركة أو حفظ. 0.5: زر عائم 42×42 أعلى يسار النافذة مثل X Download 1.9 واستخراج رابطها المجرّب.",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
    "file": "packages/xsave.json",
-   "sha256": "debef3c37c8c47f96b144169717a3ff150fd941206268b8fcbf02e4189648675"
+   "sha256": "d661041ff21657122b02e807c068ccd995de661048e3833ba83ed43a09cb47df"
   },
   {
    "id": "com.34306.duobar",
