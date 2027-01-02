@@ -16,13 +16,13 @@
   {
    "id": "com.34306.duobar",
    "name": "DuoBar",
-   "version": "2.0-beta.5",
+   "version": "2.0-beta.6",
    "author": "34306",
    "description": "DuoBar للعربي، ويعرض 5G أو LTE عند إطفاء الواي فاي.",
    "section": "Status Bar",
    "only": "bar",
    "file": "packages/duobar-ar.json",
-   "sha256": "3646f4dbe84c7dc6df4e4d86a97a1b0acf1a3320fc7973e3f84b8f57ad736649"
+   "sha256": "00a9ae0860e58bb8f4412aa20bdb9d4f21175446bbacced31e9ed87438daa3aa"
   },
   {
    "id": "com.imoosh61.paddock",
