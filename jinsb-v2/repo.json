@@ -16,13 +16,13 @@
   {
    "id": "com.34306.duobar",
    "name": "DuoBar",
-   "version": "2.0-beta.3",
+   "version": "2.0-beta.4",
    "author": "34306",
    "description": "DuoBar مع دعم الأيقونات في الجهة اليسرى (الواجهة العربية).",
    "section": "Status Bar",
    "only": "bar",
    "file": "packages/duobar-ar.json",
-   "sha256": "99d673262fb8e90a7d6aae1a23199580edd68a53ec4b0ae9f927c63f925de426"
+   "sha256": "a9b3e10ffd7365a58a06def5d5d362e72cad029bd6c4c4295128cfad8d3c0825"
   },
   {
    "id": "com.imoosh61.paddock",
