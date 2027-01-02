@@ -18,11 +18,11 @@
    "name": "DuoBar",
    "version": "2.0-beta.4",
    "author": "34306",
-   "description": "DuoBar مع دعم الأيقونات في الجهة اليسرى (الواجهة العربية).",
+   "description": "DuoBar للعربي، ويعرض 5G أو LTE عند إطفاء الواي فاي.",
    "section": "Status Bar",
    "only": "bar",
    "file": "packages/duobar-ar.json",
-   "sha256": "a9b3e10ffd7365a58a06def5d5d362e72cad029bd6c4c4295128cfad8d3c0825"
+   "sha256": "8c1f51c3a4dd6cbc7c01559ccc1e912d8d765c140e8fc57a92aaad2d196f434a"
   },
   {
    "id": "com.imoosh61.paddock",
