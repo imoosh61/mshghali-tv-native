@@ -1,17 +1,17 @@
 {
  "name": "imoosh61",
- "description": "مصدر jinsb من imoosh61: تنزيل فيديوهات X وحلقة حالة DuoBar بالعربية ودوك PadDock.",
+ "description": "مصدر jinsb من imoosh61: تنزيل فيديوهات X بـXSave وحلقة حالة DuoBar بالعربية ودوك PadDock.",
  "packages": [
   {
-   "id": "com.imoosh61.xdownload",
-   "name": "X Download",
-   "version": "1.9",
+   "id": "com.imoosh61.xsave",
+   "name": "XSave",
+   "version": "0.2",
    "author": "imoosh61",
-   "description": "زر سهم دائري شفاف عائم على نافذة X مع شريط تقدم (1.9): أصغر قليلًا وثابت الظهور أثناء تشغيل الفيديو، وينزّل الفيديو المفتوح/الظاهر حاليًا: حفظ في الصور أو الملفات أو مشاركة.",
+   "description": "تنزيل الفيديو المشغّل في X مع شريط تقدم ومشاركة أو حفظ.",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
-   "file": "packages/com.imoosh61.xdownload-1.9.json",
-   "sha256": "2124dd6b919c31556b0730adf532e9f9e8c55030d0b70723f58a14bb93854479"
+   "file": "packages/xsave.json",
+   "sha256": "a132574bb2ffbd9a07f3d61f7e8d0ac4984a6efd3e378ed61e1c2e03fca8b612"
   },
   {
    "id": "com.34306.duobar",
