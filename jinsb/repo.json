@@ -1,6 +1,6 @@
 {
  "name": "imoosh61",
- "description": "مصدر jinsb من imoosh61: تنزيل فيديوهات X.",
+ "description": "مصدر jinsb من imoosh61: تنزيل فيديوهات X وحلقة حالة RingBar.",
  "packages": [
   {
    "id": "com.imoosh61.xdownload",
@@ -12,6 +12,16 @@
    "app": "com.atebits.Tweetie2",
    "file": "packages/com.imoosh61.xdownload-1.9.json",
    "sha256": "2124dd6b919c31556b0730adf532e9f9e8c55030d0b70723f58a14bb93854479"
+  },
+  {
+   "id": "com.imoosh61.ringbar",
+   "name": "RingBar",
+   "version": "1.0",
+   "author": "imoosh61",
+   "description": "حلقة بجانب الجزيرة الديناميكية: نسبة البطارية والشحن فوق، الواي فاي بالوسط، ونقاط الشبكة تحت. تعمل مع الواجهة العربية (البطارية يسار). الحجم الافتراضي 34×34. عطّل أي DuoBar آخر قبل تفعيلها.",
+   "section": "Status Bar",
+   "file": "packages/com.imoosh61.ringbar-1.0.json",
+   "sha256": "d17d21dd731be6d48fd2128984fc8868963338261dd7eaa92e35f6a1776bed2b"
   }
  ]
 }
